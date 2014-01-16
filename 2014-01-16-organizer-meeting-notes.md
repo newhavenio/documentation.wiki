@@ -2,15 +2,17 @@
 * Discuss how we make decisions (vote, fist of five, etc)
 * Should we Inc.?
 * Discuss Conferences
-* Where do we start?
-* What decisions need to be made first?
+  * Where do we start?
+  * What decisions need to be made first?
 
 ## Notes
 
-How to make decisions
-* [Fists of five](http://whatis.techtarget.com/definition/fist-to-five-fist-of-five) to move topics forward
+### How to make decisions
 
-Should we incorporate and make a non-profit
+[Fists of five](http://whatis.techtarget.com/definition/fist-to-five-fist-of-five) to move topics forward
+
+### Should we incorporate and make a non-profit?
+
 * Need to accept funds
   - Need to rent venues, enter into agreements
 * Partner with MakeHaven, or somebody else?
@@ -24,7 +26,9 @@ Should we incorporate and make a non-profit
   - Melanie will do research on the process
   - Kyle will contact law firms when appropriate
 
-Feb meetup
+### Feb meetup
+
+Remember: host != sponsor.
 
 * Possible new hosts:
   - PR
@@ -36,9 +40,9 @@ Feb meetup
 * Kyle & Zack to visit GreyWall
 * If peeps w/ not enough space want to sponsor, can host at Grove
 
-Mini-conf
+### Mini-conf
 
-* Nhv area devs
+* Audience: Nhv area devs
   - Start-up bent
   - not as much enterprise
 * Topics to cover
@@ -69,9 +73,20 @@ Mini-conf
   - A Friday?
   - Sat June 7th?
 
+### For Next Lunch:
+
+* Melanie will research incorporating: costs & duties.
+* Dan will get info on hosting the conf at ArtSpace
+* Kyle will get info on hosting the conf at Yale, with YEI/ITS
+* Zack will get info on hosting the conf under the SupaThug
+* Zack will ask Greywall to sponsor the Feb meetup, and The Grove to host it
+
+See you at YEI.
+
 ### Authors
 
 * Kyle Jensen
+* Dan Bernier
 
 ### In attendance
 

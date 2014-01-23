@@ -18,7 +18,7 @@ We need speakers.
 
 ## Venue
 
-*ArtSpace*
+### ArtSpace
 
 They can hold ~90 people, with wifi & seats & PA. 
 $1000 for 4 hours
@@ -28,7 +28,7 @@ It has the space & the facilities, it's close to lots of restaurants for lunch, 
 
 We'll have to avoid their summer sculpture exhibit, Dan's waiting on the dates for that.
 
-*Yale TEAL*
+### Yale TEAL
 
 http://its.yale.edu/services/teaching-and-learning/computer-classrooms/teal-classroom
 
@@ -38,6 +38,8 @@ Adam & Casey will present next week on firmer details.
 How will we provide food? Do we have to use Yale's catering?
 
 # April Social
+
+2013/04/09
 
 Our April social will be at Christie's, Joel got us drink specials.
 

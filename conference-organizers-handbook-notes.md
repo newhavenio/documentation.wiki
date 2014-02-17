@@ -71,7 +71,7 @@ Sponsor stands depend entirely on the venue. [read more](http://www.quirksmode.o
 Subtract 4% of ticket price for handling.
 *[EventBrite](https://www.eventbrite.com/l/conferences/) takes 2.5% + $0.99,
 capped at $9.95 per ticket, plus 3% for credit-card processing. That means, if we charge < $25, their cut is > 10%. We can pay
-that ourselves, or make attendees pay it.*
+that ourselves, or make attendees pay it. I say we pay it ourselves: build it into the ticket price. I hate tack-on fees.*
 
 Don't assume you'll sell all the tickets.
 

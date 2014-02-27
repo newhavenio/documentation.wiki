@@ -50,7 +50,16 @@ TODO
 
 ### Uncle Bob Martin
 
-TODO
+* Coined the SOLID principles of OO design
+* Author: "Clean Code"
+
+
+### John Resig
+
+* Lives in Brooklyn
+* Author: jQuery, Processing.js
+* works at Khan Academy
+* [Building a Better DOM API at JSConf](http://www.youtube.com/watch?v=7y-M2N5fNu8)
 
 ### Oliver Steele
 

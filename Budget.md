@@ -48,5 +48,5 @@ ZB: This is obviously a quick draft outline, to start the conversation.
   * Statewide/Enterprise
     * e.g. Sikorsky, CTC, etc
 1. Examples:
-* [Los Angeles Ruby Conf](http://larubyconf.com/sponsors)
-* [Nordic Ruby Conf](http://www.nordicruby.org/sponsors)
+  * [Los Angeles Ruby Conf](http://larubyconf.com/sponsors)
+  * [Nordic Ruby Conf](http://www.nordicruby.org/sponsors)

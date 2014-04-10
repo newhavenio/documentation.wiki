@@ -1,0 +1,50 @@
+# Expenses
+
+ZB: This is obviously a quick draft outline, to start the conversation.
+
+### Attendee Perks and Services
+1. Name badge laminates
+  * Branding:
+    * NoLang
+    * sponsor?
+1. Neck Lanyards
+  * Branding:
+    * NoLang
+    * sponsor?
+1. T-shirt
+  * [American Apparel](http://www.americanapparel.net/wholesaleresources/infoUS.html) t-shirt stock
+  * Screenprinting
+    * [Campus Customs](http://www.campuscustoms.com)?
+    * Other
+  * Branding
+    * NoLang
+    * sponsor?
+1. Lunch
+  * food trucks
+    * coupon included w/ registration
+1. Dinner / After Party
+  * food
+    * pay-your-own?
+    * sponsored buffet?
+  * drinks
+    * 2 drink tickets sponsored?
+      * beer and wine only?
+    * pay-your-own rest of evening?
+1. Speakers
+  * stipend
+  * travel / lodging / food
+
+# Revenue
+### Attendee Registration Fee
+### Sponsorship
+1. Levels
+  * Gold, Silver, Bronze
+    * Save Platinum for a late-arriving super-angel w/ $10,000
+1. Target Companies
+  * Local/Startups
+    * e.g. Continuity, SeeClickFix, Prometheus, Pit Rho, etc
+  * Statewide/Enterprise
+    * e.g. Sikorsky, CTC, etc
+1. Examples:
+* [Los Angeles Ruby Conf](http://larubyconf.com/sponsors)
+* [Nordic Ruby Conf](http://www.nordicruby.org/sponsors)

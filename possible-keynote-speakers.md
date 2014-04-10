@@ -68,3 +68,10 @@ TODO
 * Worked on many functional-style JavaScript libraries
 * Has [Erdös number](https://en.wikipedia.org/wiki/Erd%C5%91s_number) 7
 * No videos of his talks, but here are [slides from several](http://www.osteele.com/#talks)
+
+### Edward Snowden
+
+* Retired from CIA.
+* Leaked [NSA files](http://www.theguardian.com/world/the-nsa-files).
+* Lives in an undisclosed location in Russia ([but is seeking asylum in the EU](http://www.npr.org/blogs/thetwo-way/2014/03/07/287459845/edward-snowden-tells-eu-parliament-he-wants-asylum-in-europe)).
+* Travel arrangements could be complicated.

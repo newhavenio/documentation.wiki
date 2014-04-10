@@ -38,8 +38,10 @@ ZB: This is obviously a quick draft outline, to start the conversation.
 ### Attendee Registration Fee
 ### Sponsorship
 1. Levels
-  * Gold, Silver, Bronze
+  * Gold, Silver, Bronze?
     * Save Platinum for a late-arriving super-angel w/ $10,000
+  * Pepe's, Sally's, Modern?
+  * Other nerdy or local reference?
 1. Target Companies
   * Local/Startups
     * e.g. Continuity, SeeClickFix, Prometheus, Pit Rho, etc

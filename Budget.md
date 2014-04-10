@@ -35,7 +35,14 @@ _This is obviously a quick draft outline, to start the conversation. -ZB_
   * travel / lodging / food
 
 # Revenue
-### Attendee Registration Fee
+### Attendee Registration
+* Ticket Types (relax, just examples!)
+  * **Attendee - Student**: $40
+  * **Attendee - Early Bird**: $60 (ends 5/31)
+  * **Attendee - Regular**: $80 (ends 8/31)
+  * **Attendee - Walk-up**: $100 (9/6 only)
+  * **Speaker**: FREE (invite only)
+
 ### Sponsorship
 1. Levels
   * Gold, Silver, Bronze?

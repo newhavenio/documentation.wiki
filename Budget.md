@@ -44,11 +44,12 @@ _This is obviously a quick draft outline, to start the conversation. -ZB_
   * **Speaker**: FREE (invite only)
 
 ### Sponsorship
-1. Levels
-  * Gold, Silver, Bronze?
+1. Sponsor Tiers
+  * Gold, Silver, Bronze
     * Save Platinum for a late-arriving super-angel w/ $10,000
-  * Pepe's, Sally's, Modern?
-  * Other nerdy or local reference?
+  * Other nerdy/local reference?
+    * Pepe's, Sally's, Modern? (nevermind, that's a fight)
+    * Nutmegs, Blades, Nighthawks, Beast (historic hockey teams)
 1. Target Companies
   * Local/Startups
     * e.g. Continuity, SeeClickFix, Prometheus, Pit Rho, etc

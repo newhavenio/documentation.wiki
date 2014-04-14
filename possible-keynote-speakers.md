@@ -62,6 +62,14 @@
 
 TODO
 
+### Mike Bernstein
+
+* Lives in Brooklyn
+* Spoke [at GoRuCo 2013 on garbage collection](https://www.youtube.com/watch?v=t8dj56h2gbg), and speaking [at GoRuCo 2014 on static typing](http://goruco.com/speakers/2014/mike-bernstein/)
+* Hugely entertaining speaker
+* [@mrb_bk](https://twitter.com/mrb_bk)
+* a guy who loves awesome theory, applied
+
 ### Uncle Bob Martin
 
 * Coined the SOLID principles of OO design

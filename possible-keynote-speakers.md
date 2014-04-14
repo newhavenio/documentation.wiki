@@ -45,6 +45,8 @@
 
 ### Avdi Grimm
 
+*Seems he just went on vacation & unfollowed everyone. Will try again in 1 week.*
+
 * Ruby mini-celebrity, regular on Ruby Rogues podcast
 * Author: Confident Ruby, Exceptional Ruby, Objects on Rails
 * Produces RubyTapas screencasts

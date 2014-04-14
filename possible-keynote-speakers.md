@@ -34,6 +34,12 @@
 * Regular conf/keynote speaker, on Clojure, software design, complexity, functional programming
 * [RailsConf keynote: Simplicity Matters](http://www.youtube.com/watch?v=rI8tNMsozo0)
 
+### Hilary Mason
+
+* [Data Scientist and hacker](http://www.hilarymason.com/)
+* Lives in NYC
+* Regular speaker: even wrote [a series of helpful posts on speaking at confs](http://www.hilarymason.com/category/speaking/)
+
 ### Sandi Metz
 
 *Dan emailed, waiting for reply*
@@ -60,7 +66,6 @@ TODO
 
 * Coined the SOLID principles of OO design
 * Author: "Clean Code"
-
 
 ### John Resig
 

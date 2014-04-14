@@ -17,6 +17,8 @@
 
 ### Paul Hudak
 
+*Dan emailed, waiting for reply*
+
 * New Haven local - Yale CS prof
 * Worked on the Haskell language
 * Wrote [The Haskell School of Expression](http://www.amazon.com/The-Haskell-School-Expression-Programming/dp/0521644089) and [The Haskell School of Music](http://haskell.cs.yale.edu/euterpea/haskell-school-of-music/)
@@ -25,12 +27,16 @@
 
 ### Rich Hickey
 
+*Dan is looking for the best way to contact him - reached out to a mutual colleague*
+
 * Lives in "Greater NYC Area", according to LinkedIn
 * Wrote the Clojure language
 * Regular conf/keynote speaker, on Clojure, software design, complexity, functional programming
 * [RailsConf keynote: Simplicity Matters](http://www.youtube.com/watch?v=rI8tNMsozo0)
 
 ### Sandi Metz
+
+*Dan emailed, waiting for reply*
 
 * Lives in North Carolina
 * Author: [Practical Object Oriented Design in Ruby](http://www.amazon.com/Practical-Object-Oriented-Design-Ruby-Addison-Wesley/dp/0321721330/)

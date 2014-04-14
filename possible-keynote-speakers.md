@@ -77,6 +77,8 @@ TODO
 
 ### Edward Snowden
 
+*Dan emailed, but then got disappeared.*
+
 * Retired from CIA.
 * Leaked [NSA files](http://www.theguardian.com/world/the-nsa-files).
 * Lives in an undisclosed location in Russia ([but is seeking asylum in the EU](http://www.npr.org/blogs/thetwo-way/2014/03/07/287459845/edward-snowden-tells-eu-parliament-he-wants-asylum-in-europe)).

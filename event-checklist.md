@@ -16,9 +16,11 @@ so the speakers know about how many to look for
 
 ## Day of
 
-Call ahead for pizza
+**Double-check RSVP count**: people often RSVP at the last minute, so you might get a surge. NHv.io events usually get about 100% turnout: if the RSVP count says 50, expect about 50.
 
-Make sure you have the projector & PA available
+Call ahead for pizza: estimate 3-4 people per 18" pie.
+
+Make sure you have the projector & PA available, if it's a large group.
 
 Check w/ the host, that they're expecting you
 

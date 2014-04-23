@@ -38,4 +38,14 @@ Hang up signs (lobby, etc)
 
 Put out name tags & markers
 
+## Start the event
 
+Welcome the people. It's always nice to thank them for coming.
+
+Remember to thank the sponsor & the host: say who they are, maybe give a short blurb on what they do. Are they hiring?
+
+Point out where the food & drink are.
+
+## During the event
+
+Take photos, & tweet them! [Couple them with a quote](https://twitter.com/newhavenio/status/458768403797651456), if someone's giving a talk. [Give some context on  the event](https://twitter.com/zbeat/status/458727013365579777).

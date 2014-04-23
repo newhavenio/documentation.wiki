@@ -28,6 +28,8 @@ Check w/ the host, that they're expecting you
 
 Put in an order for pizza
 
+Pack up the name tags & markers
+
 Pick up beer/soda
 
 ## One hour before

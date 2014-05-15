@@ -3,7 +3,7 @@
 - 9:00am - 9:30am Talk I
 - 9:30am - 9:45am Q&A + Interlude
 - 9:45am - 10:15am Talk II
-- 10:15am - 10:30am Q&A + Interlude
+- 10:15am - 10:30am Networking Opportunity
 - 10:30am - 11:00am Talk III
 - 11:00am - 11:15am Q&A + Interlude
 - 11:15am - 11:45am Talk IV
@@ -11,7 +11,7 @@
 - 12:00pm - 1:30pm Lunch
 - 1:30pm - 2:00pm Afternoon Session I?
 - 2:00pm - 2:15pm Interlude
-- 2:15pm - 2:45pm Afternoon Session II?
+- 2:15pm - 2:45pm Lightning Talks
 - 2:45pm - 3:00pm Interlude
 - 3:00pm - 3:30pm Afternoon Session III?
 - 3:30pm - 3:45pm Interlude

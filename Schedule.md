@@ -69,4 +69,3 @@ Afterparty Food
 
 ##Logistics
 - 8:00am get breakfast
-- 12:00pm someone at TEAL to receive food

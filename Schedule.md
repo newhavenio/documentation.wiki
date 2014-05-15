@@ -1,3 +1,6 @@
+##About
+Help you get exposure to tools practices and ideas that will make your life as a developer better.
+
 General topics include design, tdd, pairing, algorithms & new ideas, tool, techniques, glance into the variety of frameworks we have, maybe build tools `grunt vs rake`.
 
 ##Published Schedule

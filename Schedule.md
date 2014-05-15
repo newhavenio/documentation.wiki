@@ -5,6 +5,9 @@
 - 9:45am - 10:15am Talk II
 - 10:15am - 10:30am Q&A + Interlude
 - 10:30am - 11:00am Talk III
+- 11:00am - 11:15am Q&A + Interlude
+- 11:15am - 11:45am Talk IV
+- 11:45am - 12:00pm Q&A + Interlude
 - 12:00pm - 1:00pm 
 
 ##Logistics

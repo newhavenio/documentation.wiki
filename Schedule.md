@@ -1,4 +1,5 @@
 ##Published Schedule
+
 Morning
 - 8:15am - 9:00am Registration & Breakfast
 - 9:00am - 9:30am Talk I
@@ -10,6 +11,7 @@ Morning
 - 11:15am - 11:45am Talk IV
 - 11:45am - 12:00pm Q&A + Interlude
 - 12:30
+
 Afternoon
 - 12:30pm - 2:00pm Lunch
 - 1:30pm - 2:00pm Afternoon Session I?

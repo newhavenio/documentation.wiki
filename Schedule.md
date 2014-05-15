@@ -1,3 +1,5 @@
+General topics include design, tdd, pairing, algorithms & new ideas, tool, techniques, glance into the variety of frameworks we have, maybe build tools.
+
 ##Published Schedule
 
 Morning

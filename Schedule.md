@@ -34,6 +34,7 @@ Afternoon
 - 5:20pm - 5:45pm Closing Speaker
 
 Evening
+- 5:45pm suggest Happy Hour at a bar with food?
 - 7:00pm - ?:??pm After Party
 
 ##Food

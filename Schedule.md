@@ -19,6 +19,19 @@
 - 4:15pm - 4:30pm Interlude
 - 4:30pm - 5:00pm Closing Speaker
 
+##Food
+Breakfast Options
+- coffee, bagels, fruit, etc
+
+Lunch Options
+- Include in ticket price, give meal tickets for local restaurants
+- Yale Dining Walk-In (not open Saturdays)
+- Yale Catering
+
+Snack Options
+- get our own
+- snacks & drinks during the conference
+
 ##Logistics
 - 8:00am get breakfast
 - 12:00pm someone at TEAL to receive food

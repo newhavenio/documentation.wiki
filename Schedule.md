@@ -33,6 +33,9 @@ Afternoon
 - 4:15pm - 4:30pm Interlude
 - 5:20pm - 5:45pm Closing Speaker
 
+Evening
+- 7:00pm - ?:??pm After Party
+
 ##Food
 Breakfast Options
 - coffee, bagels, fruit, etc

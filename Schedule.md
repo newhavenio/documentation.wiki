@@ -9,9 +9,11 @@ General topics include design, tdd, pairing, algorithms & new ideas, tool, techn
 
 ##Published Schedule
 
+hours don't line up
 Morning
 - 8:15am - 9:00am Registration & Breakfast
 - 9:00am - 9:30am Talk I
+- need to add in 30 min announcements / sponsor && move down everything 30 min
 - 9:30am - 9:45am Q&A + Sponsor + Interlude
 - 9:45am - 10:15am Talk II
 - 10:15am - 10:30am Q&A  + Interlude
@@ -23,6 +25,7 @@ Morning
 
 Afternoon
 - 12:30pm - 2:00pm Lunch
+- need to shift everything down 30 min
 - 1:30pm - 2:00pm Afternoon Session I?
 - 2:00pm - 2:15pm Sponsor + Interlude
 - 2:15pm - 2:45pm Lightning Talks

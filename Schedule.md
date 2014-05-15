@@ -1,4 +1,5 @@
 ##Published Schedule
+Morning
 - 8:15am - 9:00am Registration & Breakfast
 - 9:00am - 9:30am Talk I
 - 9:30am - 9:45am Q&A + Sponsor + Interlude
@@ -8,7 +9,9 @@
 - 11:00am - 11:15am Q&A + Interlude
 - 11:15am - 11:45am Talk IV
 - 11:45am - 12:00pm Q&A + Interlude
-- 12:00pm - 1:30pm Lunch
+- 12:30
+Afternoon
+- 12:30pm - 2:00pm Lunch
 - 1:30pm - 2:00pm Afternoon Session I?
 - 2:00pm - 2:15pm Sponsor + Interlude
 - 2:15pm - 2:45pm Lightning Talks
@@ -17,7 +20,7 @@
 - 3:30pm - 3:45pm Interlude
 - 3:45pm - 4:15pm Afternoon Session IIV?
 - 4:15pm - 4:30pm Interlude
-- 4:30pm - 5:00pm Closing Speaker
+- 5:20pm - 5:45pm Closing Speaker
 
 ##Food
 Breakfast Options

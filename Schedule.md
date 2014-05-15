@@ -37,7 +37,12 @@ Evening
 - 5:45pm suggest Happy Hour
   - beers at TEAL?
   - at a [bar with food](https://docs.google.com/a/yale.edu/spreadsheet/ccc?key=0As7eC7RVMosodEd6YWpKd000Zm9aaEFZNmJwUlFUdnc&usp=drive_web#gid=13)?
+    - Rudy's till 6:30
+    - Ordinary till 7:00
+    - Box 63 till 7:00
 - 7:00pm - ?:??pm After Party
+  - Back room of BAR?
+    - might have cover
 
 ##Food
 Breakfast Options
@@ -51,6 +56,7 @@ Lunch Options
 Snack Options
 - get our own
 - snacks & drinks during the conference
+- afternoon slump sweet snack
 
 Dinner Options
 - free for all

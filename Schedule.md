@@ -10,7 +10,7 @@
 - 11:45am - 12:00pm Q&A + Interlude
 - 12:00pm - 1:30pm Lunch
 - 1:30pm - 2:00pm Afternoon Session I?
-- 2:00pm - 2:15pm Interlude
+- 2:00pm - 2:15pm Sponsor + Interlude
 - 2:15pm - 2:45pm Lightning Talks
 - 2:45pm - 3:00pm Interlude
 - 3:00pm - 3:30pm Afternoon Session III?

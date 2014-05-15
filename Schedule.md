@@ -54,12 +54,14 @@ Breakfast Options
 Lunch Options
 - Include in ticket price, give meal tickets for local restaurants
 - Yale Dining Walk-In (not open Saturdays)
-- [Yale Catering](http://www.yale.edu/dining/catering/)
+- [Yale Catering](http://www.yale.edu/dining/catering/) is a great option. Casey will get a cost estimate.
+- *Where* to eat? Can't have food in TEAL, unless we cover the tables w/ a cloth. Casey will see whether Yale's nearby dining hall is available that day.
 
 Snack Options
 - get our own
 - snacks & drinks during the conference
 - afternoon slump sweet snack
+  - **volunteer**: find some sweet snack vendors: cannoli truck, cupcake truck, insomnia cookie...
 
 Dinner Options
 - free for all

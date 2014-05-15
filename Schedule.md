@@ -26,7 +26,7 @@ Breakfast Options
 Lunch Options
 - Include in ticket price, give meal tickets for local restaurants
 - Yale Dining Walk-In (not open Saturdays)
-- Yale Catering
+- [Yale Catering](http://www.yale.edu/dining/catering/)
 
 Snack Options
 - get our own

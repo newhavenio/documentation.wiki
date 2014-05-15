@@ -1,9 +1,9 @@
 ##Published Schedule
 - 8:15am - 9:00am Registration & Breakfast
 - 9:00am - 9:30am Talk I
-- 9:30am - 9:45am Q&A + Interlude
+- 9:30am - 9:45am Q&A + Sponsor + Interlude
 - 9:45am - 10:15am Talk II
-- 10:15am - 10:30am Networking Opportunity
+- 10:15am - 10:30am Q&A  + Interlude
 - 10:30am - 11:00am Talk III
 - 11:00am - 11:15am Q&A + Interlude
 - 11:15am - 11:45am Talk IV

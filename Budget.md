@@ -46,15 +46,17 @@ _This is obviously a quick draft outline, to start the conversation. -ZB_
 ### Sponsorship
 1. Sponsor Tiers
   * Gold, Silver, Bronze
-    * Save Platinum for a late-arriving super-angel w/ $10,000
+    * Save Platinum for a late-arriving super-angel w/ $10,000?
   * Other nerdy/local reference?
     * Pepe's, Sally's, Modern? (nevermind, that's a fight)
     * Nutmegs, Blades, Nighthawks, Beast (historic hockey teams)
 1. Target Companies
-  * Local/Startups
-    * e.g. Continuity, SeeClickFix, Prometheus, Pit Rho, etc
-  * Statewide/Enterprise
-    * e.g. Sikorsky, CTC, etc
+  * Local/Startup
+    * e.g. Continuity Control, SeeClickFix, Prometheus, Digital Surgeons, Pit Rho
+  * Enterprise
+    * e.g. Sikorsky, ESPN, General Electric
+  * State
+    * e.g. CTC, CI
 1. Examples:
   * Nordic Ruby Conf: [sponsor list](http://www.nordicruby.org/sponsors) | [one-sheet (PDF)](http://www.nordicruby.org/files/nordicruby-sponsorship.pdf)
   * Los Angeles Ruby Conf: [sponsor list](http://larubyconf.com/sponsors) | [one-sheet (PDF)](http://larubyconf.com/assets/2014-sponsorship-prospectus.pdf)

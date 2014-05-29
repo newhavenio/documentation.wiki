@@ -52,7 +52,7 @@ _This is obviously a quick draft outline, to start the conversation. -ZB_
     * Nutmegs, Blades, Nighthawks, Beast (historic hockey teams)
 1. Target Companies
   * Local/Startup
-    * e.g. Continuity Control, SeeClickFix, Prometheus, Digital Surgeons, Pit Rho
+    * e.g. Continuity Control, SeeClickFix, Prometheus, Digital Surgeons, Pit Rho, Core Informatics
   * Enterprise
     * e.g. Sikorsky, ESPN, General Electric
   * State

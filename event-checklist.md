@@ -1,5 +1,7 @@
 # How to Run a NewHaven.io Meetup
 
+_Be sure to see [[How to Schedule a NewHaven.io Meetup]], too._
+
 *Note:* This is totally draft, and basically place-holder.
 Feel free to add/remove/reorganize stuff.
 

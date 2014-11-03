@@ -11,8 +11,8 @@ It's OK to leave the tag off, if none of the standard tags apply. In that case, 
 The standard tags are:
 * DevOps
 * GenArt
-* JVM
 * JS
+* JVM
 * Mobile
 * .Net
 * Ruby

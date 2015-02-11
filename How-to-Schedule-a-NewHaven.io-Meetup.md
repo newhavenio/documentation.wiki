@@ -9,6 +9,7 @@ To help people see, quickly, what a meetup is about, preface your event's name w
 It's OK to leave the tag off, if none of the standard tags apply. In that case, feel free to suggest a tag! Tell the organizers, and we'll work it out.
 
 The standard tags are:
+* Agile
 * DevOps
 * GenArt
 * JS

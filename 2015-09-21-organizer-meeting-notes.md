@@ -4,7 +4,7 @@
 
 ---
 
-1. hack night for nhv.io  (convert website from Gumby to…?)
+1. hack night for nhv.io  (convert website from Gumby to bootstrap)
 	* Hack night is quick “state of the union” followed by porting the site to bootstrap
 	* Think about a future UX-centric hack night 
 	- “Somebody” make a branch and make the first commit (css) 

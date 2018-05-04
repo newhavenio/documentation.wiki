@@ -10,3 +10,6 @@ A collection of fiction and non fiction that people in our community have liked/
 # Fiction
 * Harry Potter Series (Rowling) - :-)
 * LOTR Series (Tolkien) - :-)
+* Suarez, D. (2006). _Daemon : a novel._ Los Angeles: Verdugo Press. [978-0978627102](http://daniel-suarez.com/)
+* Suarez, D. (2011). _Freedom<sup>TM</sup>._ New York, N.Y., USA: Signet. [978-0451231895](http://daniel-suarez.com/)
+* Suarez, D. (2013). _Kill decision._ New York: Penguin Group. [978-0451417701](http://daniel-suarez.com/)

@@ -8,3 +8,5 @@ A collection of fiction and non fiction that people in our community have liked/
 # Non Fiction - etc
 
 # Fiction
+* Harry Potter Series (Rowling) - :-)
+* LOTR Series (Tolkien) - :-)

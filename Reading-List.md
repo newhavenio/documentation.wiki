@@ -4,7 +4,10 @@ A collection of fiction and non fiction that people in our community have liked/
 
 
 # Non Fiction - Programming
-
+* The Pragmatic Programmer: From Journeyman to Master (Hunt)
+* Clean Code: A Handbook of Agile Software Craftsmanship (Martin)
+* The Art of Readable Code: Simple and Practical Techniques for Writing Better Code (Boswell)
+* Practical Object-Oriented Design in Ruby (Menetz)
 # Non Fiction - etc
 
 # Fiction

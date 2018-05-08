@@ -10,6 +10,7 @@ A collection of fiction and non fiction that people in our community have liked/
 * I Heart Logs: Event Data, Stream Processing, and Data Integration (Kreps)
 * 99 Bottles of OOP (Mentz)
 * Practical Object-Oriented Design in Ruby (Mentz)
+* "Compilers: Principles, Techniques, and Tools" by Aho, Sethi, and Ullman
 
 
 # Non Fiction - etc

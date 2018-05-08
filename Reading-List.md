@@ -9,9 +9,14 @@ A collection of fiction and non fiction that people in our community have liked/
 * The Art of Readable Code: Simple and Practical Techniques for Writing Better Code (Boswell)
 * 99 Bottles of OOP (Mentz)
 * Practical Object-Oriented Design in Ruby (Mentz)
+
+
 # Non Fiction - etc
+* Hegel’s The Phenomenology of Spirit
+* A Pattern Language: Towns, Buildings, Construction by Christopher W. Alexander
 
 # Fiction
+* Foundation-Isaac-Asimov
 * Harry Potter Series (Rowling) - :-)
 * LOTR Series (Tolkien) - :-)
 * Suarez, D. (2006). _Daemon : a novel._ Los Angeles: Verdugo Press. [978-0978627102](http://daniel-suarez.com/)

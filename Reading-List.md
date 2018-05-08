@@ -12,6 +12,7 @@ A collection of fiction and non fiction that people in our community have liked/
 * Practical Object-Oriented Design in Ruby (Mentz)
 * "Compilers: Principles, Techniques, and Tools" by Aho, Sethi, and Ullman
 * The C Programming Language
+* - https://www.amazon.com/Art-Readable-Code-Practical-Techniques/dp/0596802293
 
 # Non Fiction - etc
 * Hegel’s The Phenomenology of Spirit

@@ -18,6 +18,7 @@ A collection of fiction and non fiction that people in our community have liked/
 * A Pattern Language: Towns, Buildings, Construction by Christopher W. Alexander
 
 # Fiction
+* Mistborn by Brandon Sanderson
 * Foundation-Isaac-Asimov
 * The Worthing Chronicle
 * The Kingkiller Chronicle

@@ -19,6 +19,7 @@ A collection of fiction and non fiction that people in our community have liked/
 
 # Fiction
 * Foundation-Isaac-Asimov
+* The Worthing Chronicle
 * Harry Potter Series (Rowling) - :-)
 * LOTR Series (Tolkien) - :-)
 * Suarez, D. (2006). _Daemon : a novel._ Los Angeles: Verdugo Press. [978-0978627102](http://daniel-suarez.com/)
